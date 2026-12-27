@@ -2,7 +2,7 @@
 
 Predicts the monthly rent of an apartment in Dhaka from its neighbourhood, size, bedrooms and bathrooms. Built with scikit-learn and XGBoost on about 15,000 cleaned rental listings.
 
-Notebook with all outputs: [NOTEBOOK_LINK](kaggle.com/casualmahir/dhaka-apartment-rent-prediction)
+Notebook with all outputs: [Notebook](https://www.kaggle.com/code/casualmahir/dhaka-apartment-rent-prediction)
 
 ## Result
 
