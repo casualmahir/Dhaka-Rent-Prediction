@@ -25,7 +25,7 @@ Example estimates from the final model:
 - **Extra features did not help.** Area per bedroom, bathrooms per bedroom and total rooms made the score slightly worse (9.9% against 9.8%), so I kept the simpler model.
 - **Tuning did not matter.** Five XGBoost settings scored within about 1.5% of each other, so the limit comes from the data (only four columns), not from the model settings.
 - **Where it is wrong.** Error is lowest for small flats (8.3% under 720 sqft) and highest for the largest quarter (11.6%). Dhanmondi was the hardest neighbourhood (13.4%).
-- **What drives rent.** size matters most, then location. Bedrooms and bathrooms add little once size is known (permutation importance and partial dependence plots, in the notebook).
+- **What drives rent.** Size matters most, then location. Bedrooms and bathrooms add little once size is known (permutation importance and partial dependence plots, in the notebook).
 
 ## Method
 
