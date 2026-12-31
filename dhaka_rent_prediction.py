@@ -14,7 +14,7 @@ from sklearn.preprocessing import OneHotEncoder
 from xgboost import XGBRegressor
 
 # ---------- 1. Load and clean ----------
-df = pd.read_csv("/kaggle/input/datasets/taeefnajib/house-rent-in-dhaka-city/houserentdhaka.csv")
+df = pd.read_csv("houserentdhaka.csv")
 df = df.drop(columns="Unnamed: 0")
 
 # Price is text like "20 Thousand" and Area is text like "1,600 sqft"
